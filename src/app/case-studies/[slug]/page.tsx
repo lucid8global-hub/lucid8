@@ -109,29 +109,29 @@ export default async function CaseStudyDetailPage({ params }: { params: Promise<
         <div className="py-12 md:py-16 space-y-6 max-w-4xl">
           <div className="flex items-center space-x-2">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">Case Study Breakdown</span>
-            <span className="text-slate-600">•</span>
+            <span className="text-slate-300">•</span>
             <span className="text-xs font-bold uppercase tracking-widest text-slate-500">{study.sector}</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             {study.title}
           </h1>
-          <p className="text-slate-400 text-sm md:text-base leading-relaxed max-w-3xl">
+          <p className="text-slate-600 text-sm md:text-base leading-relaxed max-w-3xl">
             {study.summary}
           </p>
         </div>
 
         {/* Challenges & Solutions */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-16 border-t border-slate-200">
           {/* Challenges */}
           <div className="space-y-6">
-            <h2 className="text-2xl font-bold text-white font-jakarta flex items-center">
-              <AlertTriangle className="w-5 h-5 text-amber-500 mr-2" />
+            <h2 className="text-2xl font-bold text-slate-900 font-jakarta flex items-center">
+              <AlertTriangle className="w-5 h-5 text-amber-600 mr-2" />
               <span>Target Challenges</span>
             </h2>
             <ul className="space-y-4">
               {study.challenges.map((chal, idx) => (
-                <li key={idx} className="flex items-start text-sm text-slate-400 bg-slate-950/20 border border-slate-900 p-4 rounded-xl">
-                  <span className="text-amber-500 font-bold mr-3 mt-0.5">0{idx + 1}</span>
+                <li key={idx} className="flex items-start text-sm text-slate-700 bg-amber-50/70 border border-amber-200 p-4 rounded-xl">
+                  <span className="text-amber-600 font-bold mr-3 mt-0.5">0{idx + 1}</span>
                   <span className="leading-relaxed">{chal}</span>
                 </li>
               ))}
@@ -140,13 +140,13 @@ export default async function CaseStudyDetailPage({ params }: { params: Promise<
 
           {/* Solutions */}
           <div className="space-y-6">
-            <h2 className="text-2xl font-bold text-white font-jakarta flex items-center">
-              <CheckCircle2 className="w-5 h-5 text-emerald-500 mr-2" />
+            <h2 className="text-2xl font-bold text-slate-900 font-jakarta flex items-center">
+              <CheckCircle2 className="w-5 h-5 text-emerald-600 mr-2" />
               <span>Engineering Solutions</span>
             </h2>
             <ul className="space-y-4">
               {study.architecture.map((arch, idx) => (
-                <li key={idx} className="flex items-start text-sm text-slate-300 bg-brand-blue/5 border border-brand-blue/15 p-4 rounded-xl">
+                <li key={idx} className="flex items-start text-sm text-slate-700 bg-slate-50 border border-slate-200 p-4 rounded-xl">
                   <span className="text-brand-cyan font-bold mr-3 mt-0.5">✓</span>
                   <span className="leading-relaxed">{arch}</span>
                 </li>
@@ -156,34 +156,34 @@ export default async function CaseStudyDetailPage({ params }: { params: Promise<
         </div>
 
         {/* Results Block */}
-        <div className="py-16 border-t border-slate-800/60 space-y-8">
-          <h2 className="text-2xl font-bold text-white font-jakarta">Architectural Results</h2>
+        <div className="py-16 border-t border-slate-200 space-y-8">
+          <h2 className="text-2xl font-bold text-slate-900 font-jakarta">Architectural Results</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {study.results.map((res, idx) => (
-              <div key={idx} className="bg-[#0a0a0a]/20 border border-slate-800/80 p-6 rounded-xl space-y-2">
+              <div key={idx} className="bg-white border border-slate-200 shadow-sm p-6 rounded-xl space-y-2">
                 <span className="text-xs font-bold text-brand-cyan uppercase tracking-wider block">Outcome 0{idx + 1}</span>
-                <p className="text-sm text-slate-355 leading-relaxed">{res}</p>
+                <p className="text-sm text-slate-700 leading-relaxed">{res}</p>
               </div>
             ))}
           </div>
         </div>
 
         {/* Technologies and Actions */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-t border-slate-200">
           <div className="lg:col-span-5 space-y-4">
-            <h3 className="text-lg font-bold text-white font-jakarta">Technologies Integrated</h3>
+            <h3 className="text-lg font-bold text-slate-900 font-jakarta">Technologies Integrated</h3>
             <div className="flex flex-wrap gap-2">
               {study.technologies.map((tech, idx) => (
-                <span key={idx} className="bg-[#0a0a0a] border border-slate-800 px-3 py-1.5 rounded-lg text-xs text-slate-300 font-mono">
+                <span key={idx} className="bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-lg text-xs text-slate-700 font-mono">
                   {tech}
                 </span>
               ))}
             </div>
           </div>
 
-          <div className="lg:col-span-7 bg-[#0a0a0a]/10 border border-slate-800 p-8 rounded-2xl flex flex-col justify-center space-y-4">
-            <h4 className="text-base font-bold text-white font-jakarta">Have a similar architectural challenge?</h4>
-            <p className="text-sm text-slate-400 leading-relaxed">
+          <div className="lg:col-span-7 bg-slate-50 border border-slate-200 p-8 rounded-2xl flex flex-col justify-center space-y-4">
+            <h4 className="text-base font-bold text-slate-900 font-jakarta">Have a similar architectural challenge?</h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
               We help companies transition from legacy bottlenecks to clean, secure systems. Connect with our engineering consultants to evaluate options.
             </p>
             <div>

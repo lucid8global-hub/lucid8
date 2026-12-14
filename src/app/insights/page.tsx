@@ -36,15 +36,15 @@ export default function InsightsPage() {
 
         {/* Hero Section */}
         <div className="py-12 md:py-20 space-y-6 max-w-4xl">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-purple/10 border border-brand-purple/20">
+          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-orange-50 border border-orange-200">
             <Sparkles className="w-3.5 h-3.5 text-brand-purple" />
             <span className="text-xs font-bold uppercase tracking-wider text-brand-purple">Engineering Knowledge &amp; Analysis</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             Software &amp; AI Engineering Insights
           </h1>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
             Practical guides, cost analyses, architecture breakdowns, and technology insights for founders, CTOs, and business leaders building software and AI systems in Kerala, Bangalore, and globally.
           </p>
         </div>
@@ -55,7 +55,7 @@ export default function InsightsPage() {
             <Link
               key={art.slug}
               href={`/insights/${art.slug}`}
-              className="group flex flex-col justify-between bg-[#0a0a0a]/20 border border-slate-800/80 rounded-2xl p-6 hover:border-brand-purple/40 hover:bg-[#0a0a0a]/40 hover:shadow-xl hover:shadow-brand-purple/5 transition-all duration-300 h-full"
+              className="group flex flex-col justify-between bg-white border border-slate-200 shadow-sm rounded-2xl p-6 hover:border-brand-purple/50 hover:shadow-lg hover:shadow-orange-500/5 transition-all duration-300 h-full"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between text-xs text-slate-500">
@@ -67,16 +67,16 @@ export default function InsightsPage() {
                 </div>
 
                 <div className="space-y-2">
-                  <h2 className="text-base sm:text-lg font-bold text-white group-hover:text-brand-purple transition-colors font-jakarta leading-snug">
+                  <h2 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-purple transition-colors font-jakarta leading-snug">
                     {art.title}
                   </h2>
-                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed line-clamp-3">
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">
                     {art.summary}
                   </p>
                 </div>
               </div>
 
-              <div className="border-t border-slate-800/80 pt-4 mt-6 flex items-center justify-between text-xs text-slate-500">
+              <div className="border-t border-slate-200 pt-4 mt-6 flex items-center justify-between text-xs text-slate-500">
                 <span className="flex items-center">
                   <Users className="w-3.5 h-3.5 mr-1" />
                   {art.author.replace("Lucid8 ", "")}

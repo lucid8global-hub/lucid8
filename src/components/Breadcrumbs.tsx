@@ -16,11 +16,11 @@ export default function Breadcrumbs() {
   return (
     <nav 
       aria-label="Breadcrumb" 
-      className="flex items-center space-x-2 text-xs text-slate-400 py-3 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28"
+      className="flex items-center space-x-2 text-xs text-slate-500 py-3 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28"
     >
       <Link 
         href="/" 
-        className="hover:text-white flex items-center space-x-1 transition-colors"
+        className="hover:text-slate-900 flex items-center space-x-1 transition-colors"
       >
         <Home className="w-3.5 h-3.5" />
         <span className="sr-only">Home</span>
@@ -35,7 +35,7 @@ export default function Breadcrumbs() {
 
         return (
           <React.Fragment key={idx}>
-            <ChevronRight className="w-3 h-3 text-slate-655" />
+            <ChevronRight className="w-3 h-3 text-slate-400" />
             {isLast ? (
               <span className="text-brand-cyan font-semibold tracking-wide" aria-current="page">
                 {displayName}
@@ -43,7 +43,7 @@ export default function Breadcrumbs() {
             ) : (
               <Link 
                 href={routeTo} 
-                className="hover:text-white transition-colors"
+                className="hover:text-slate-900 transition-colors"
               >
                 {displayName}
               </Link>

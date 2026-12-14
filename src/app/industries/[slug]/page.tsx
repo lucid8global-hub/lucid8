@@ -258,28 +258,28 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
         {/* Hero Section */}
         <div className="py-12 md:py-16 space-y-6 max-w-4xl">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-purple">Target Sector Solutions</span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             {industry.title}
           </h1>
-          <p className="text-base sm:text-lg text-slate-350 font-medium leading-relaxed max-w-3xl border-l-2 border-brand-purple pl-4">
+          <p className="text-base sm:text-lg text-slate-700 font-medium leading-relaxed max-w-3xl border-l-2 border-brand-purple pl-4">
             {industry.tagline}
           </p>
-          <p className="text-slate-400 text-sm md:text-base leading-relaxed max-w-3xl pt-2">
+          <p className="text-slate-600 text-sm md:text-base leading-relaxed max-w-3xl pt-2">
             {industry.intro}
           </p>
         </div>
 
         {/* Industry Challenges & Lucid8 Solutions */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-16 border-t border-slate-200">
           {/* Sector Challenges */}
           <div className="space-y-6">
-            <h2 className="text-2xl font-bold text-white font-jakarta flex items-center">
+            <h2 className="text-2xl font-bold text-slate-900 font-jakarta flex items-center">
               <ShieldAlert className="w-5 h-5 text-brand-purple mr-2" />
               <span>Sector Challenges</span>
             </h2>
             <ul className="space-y-4">
               {industry.challenges.map((chal, idx) => (
-                <li key={idx} className="flex items-start text-sm text-slate-400 bg-[#0a0a0a]/20 border border-slate-850 p-4 rounded-xl">
+                <li key={idx} className="flex items-start text-sm text-slate-700 bg-slate-50 border border-slate-200 p-4 rounded-xl">
                   <span className="text-brand-purple font-bold mr-3 mt-0.5">0{idx + 1}</span>
                   <span className="leading-relaxed">{chal}</span>
                 </li>
@@ -289,13 +289,13 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
 
           {/* Lucid8 Technical Solutions */}
           <div className="space-y-6">
-            <h2 className="text-2xl font-bold text-white font-jakarta flex items-center">
+            <h2 className="text-2xl font-bold text-slate-900 font-jakarta flex items-center">
               <CheckCircle2 className="w-5 h-5 text-brand-cyan mr-2" />
               <span>Lucid8 Technical Solutions</span>
             </h2>
             <ul className="space-y-4">
               {industry.solutions.map((sol, idx) => (
-                <li key={idx} className="flex items-start text-sm text-slate-300 bg-brand-purple/5 border border-brand-purple/15 p-4 rounded-xl">
+                <li key={idx} className="flex items-start text-sm text-slate-700 bg-orange-50/60 border border-orange-200 p-4 rounded-xl">
                   <span className="text-brand-cyan font-bold mr-3 mt-0.5">✓</span>
                   <span className="leading-relaxed">{sol}</span>
                 </li>
@@ -305,16 +305,16 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
         </div>
 
         {/* Requirements and Considerations (Security / Testing) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 py-16 border-t border-slate-200">
           {/* Security Considerations */}
-          <div className="bg-slate-950/40 border border-slate-850 p-6 rounded-xl space-y-4">
-            <h3 className="text-lg font-bold text-white font-jakarta flex items-center">
+          <div className="bg-white border border-slate-200 shadow-sm p-6 rounded-xl space-y-4">
+            <h3 className="text-lg font-bold text-slate-900 font-jakarta flex items-center">
               <Shield className="w-5 h-5 text-brand-cyan mr-2" />
               <span>Security Considerations</span>
             </h3>
             <ul className="space-y-2.5">
               {industry.securityConsiderations.map((sec, idx) => (
-                <li key={idx} className="text-sm text-slate-400 flex items-start">
+                <li key={idx} className="text-sm text-slate-600 flex items-start">
                   <span className="w-1.5 h-1.5 bg-brand-cyan rounded-full mr-2.5 mt-2 flex-shrink-0" />
                   <span>{sec}</span>
                 </li>
@@ -323,14 +323,14 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
           </div>
 
           {/* Testing Requirements */}
-          <div className="bg-slate-950/40 border border-slate-850 p-6 rounded-xl space-y-4">
-            <h3 className="text-lg font-bold text-white font-jakarta flex items-center">
+          <div className="bg-white border border-slate-200 shadow-sm p-6 rounded-xl space-y-4">
+            <h3 className="text-lg font-bold text-slate-900 font-jakarta flex items-center">
               <Activity className="w-5 h-5 text-brand-purple mr-2" />
               <span>Testing & Quality Requirements</span>
             </h3>
             <ul className="space-y-2.5">
               {industry.testingRequirements.map((tst, idx) => (
-                <li key={idx} className="text-sm text-slate-400 flex items-start">
+                <li key={idx} className="text-sm text-slate-600 flex items-start">
                   <span className="w-1.5 h-1.5 bg-brand-purple rounded-full mr-2.5 mt-2 flex-shrink-0" />
                   <span>{tst}</span>
                 </li>
@@ -340,16 +340,16 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
         </div>
 
         {/* Tech matrix and digital opportunities */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-t border-slate-200">
           {/* Tech stack */}
           <div className="lg:col-span-5 space-y-6">
-            <h3 className="text-xl font-bold text-white font-jakarta">Target Technology Matrix</h3>
-            <p className="text-xs text-slate-450">
+            <h3 className="text-xl font-bold text-slate-900 font-jakarta">Target Technology Matrix</h3>
+            <p className="text-xs text-slate-600">
               We apply validated tools to deploy solutions for this sector:
             </p>
             <div className="flex flex-wrap gap-2">
               {industry.technologies.map((tech, idx) => (
-                <span key={idx} className="bg-[#0a0a0a] border border-slate-800 px-3 py-1.5 rounded-lg text-xs text-slate-300 font-mono">
+                <span key={idx} className="bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-lg text-xs text-slate-700 font-mono">
                   {tech}
                 </span>
               ))}
@@ -358,10 +358,10 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
 
           {/* Digital opportunities */}
           <div className="lg:col-span-7 space-y-6">
-            <h3 className="text-xl font-bold text-white font-jakarta">Digital Opportunities</h3>
+            <h3 className="text-xl font-bold text-slate-900 font-jakarta">Digital Opportunities</h3>
             <ul className="space-y-4">
               {industry.opportunities.map((opp, idx) => (
-                <li key={idx} className="flex items-start text-sm text-slate-400">
+                <li key={idx} className="flex items-start text-sm text-slate-600">
                   <span className="text-brand-cyan font-bold mr-3">0{idx + 1}</span>
                   <span className="leading-relaxed">{opp}</span>
                 </li>
@@ -371,9 +371,9 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
         </div>
 
         {/* Bottom CTA block */}
-        <div className="mt-16 p-8 bg-[#0a0a0a]/20 border border-slate-800 rounded-2xl text-center space-y-6">
-          <h3 className="text-xl font-bold text-white font-jakarta">Ready to optimize technology for your industry?</h3>
-          <p className="text-sm text-slate-400 max-w-xl mx-auto leading-relaxed">
+        <div className="mt-16 p-8 bg-slate-50 border border-slate-200 rounded-2xl text-center space-y-6">
+          <h3 className="text-xl font-bold text-slate-900 font-jakarta">Ready to optimize technology for your industry?</h3>
+          <p className="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed">
             Partner with our consulting engineers to discuss customized project roadmaps.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -387,7 +387,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<{
               href={`https://wa.me/918281184608?text=Hello%20Lucid8%2C%20I%20would%20like%20to%20discuss%2520technical%20solutions%20for%2520the%2520${slug}%2520industry.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-slate-200 border border-slate-800 hover:bg-slate-800/30"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50"
             >
               Inquire via WhatsApp
             </a>

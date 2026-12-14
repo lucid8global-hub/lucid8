@@ -9,22 +9,22 @@
   --color-navy-500: #f59e0b; /* amber-500 */
   --color-navy-600: #d97706; /* amber-600 */
   --color-navy-700: #b45309; /* amber-700 */
-  --color-navy-800: #161616; /* dark charcoal */
-  --color-navy-900: #0a0a0a; /* black panel background */
-  --color-navy-950: #000000; /* pure black */
+  --color-navy-800: #e2e8f0; /* light border slate-200 */
+  --color-navy-900: #f8fafc; /* light panel slate-50 */
+  --color-navy-950: #ffffff; /* pure white */
 
-  --color-brand-blue: #d97706; /* amber-600 */
-  --color-brand-cyan: #fbbf24; /* amber-400 */
-  --color-brand-purple: #f59e0b; /* amber-500 */
+  --color-brand-blue: #b45309; /* amber-700 */
+  --color-brand-cyan: #d97706; /* amber-600 */
+  --color-brand-purple: #ea580c; /* orange-600 */
   --color-brand-white: #ffffff;
 }
 
 :root {
-  --background: #000000;
-  --foreground: #ffffff;
+  --background: #ffffff;
+  --foreground: #0f172a;
 }
 
-/* Lucid8 defaults to a premium, dark-mode technology aesthetic by default */
+/* Lucid8 clean, high-contrast white theme aesthetic */
 body {
   background-color: var(--background);
   color: var(--foreground);
@@ -33,33 +33,33 @@ body {
   font-family: var(--font-geist-sans), sans-serif;
 }
 
-/* Let's define some premium utility classes */
+/* Subtle architectural patterns for white background */
 .bg-grid-pattern {
   background-size: 50px 50px;
   background-image: 
-    linear-gradient(to right, rgba(245, 158, 11, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(245, 158, 11, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
 }
 
 .bg-dot-pattern {
   background-size: 24px 24px;
-  background-image: radial-gradient(circle, rgba(245, 158, 11, 0.04) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(15, 23, 42, 0.07) 1px, transparent 1px);
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #ffffff 30%, #fbbf24 100%);
+  background: linear-gradient(135deg, #0f172a 20%, #d97706 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-cyan {
-  background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-purple {
-  background: linear-gradient(135deg, #ffffff 0%, #f59e0b 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #ea580c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -82,7 +82,7 @@ body {
 
 /* Focus outline styles for accessibility */
 *:focus-visible {
-  outline: 2px solid #f59e0b;
+  outline: 2px solid #d97706;
   outline-offset: 2px;
 }
 
@@ -92,15 +92,15 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #000000;
+  background: #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #161616;
+  background: #cbd5e1;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #f59e0b;
+  background: #d97706;
 }
 

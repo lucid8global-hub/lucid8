@@ -20,13 +20,13 @@ export default function ErrorBoundary({
       <div className="relative z-10 max-w-md mx-auto px-4 text-center space-y-6">
         
         {/* Error icon */}
-        <div className="inline-flex items-center justify-center w-16 h-16 bg-red-500/10 text-red-400 rounded-full border border-red-500/25">
+        <div className="inline-flex items-center justify-center w-16 h-16 bg-red-50 text-red-600 rounded-full border border-red-200">
           <AlertCircle className="w-8 h-8" />
         </div>
 
         <div className="space-y-2">
-          <h1 className="text-2xl font-extrabold text-white font-jakarta">Application Runtime Error</h1>
-          <p className="text-sm text-slate-400 leading-relaxed">
+          <h1 className="text-2xl font-extrabold text-slate-900 font-jakarta">Application Runtime Error</h1>
+          <p className="text-sm text-slate-600 leading-relaxed">
             An unexpected error occurred during client-side rendering. If this persists, please contact our support desk.
           </p>
         </div>

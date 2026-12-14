@@ -45,10 +45,10 @@ export default function CaseStudiesPage() {
         {/* Hero Section */}
         <div className="py-12 md:py-20 space-y-6 max-w-4xl">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">Selected Architectures</span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             Engineering Case Studies
           </h1>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
             We focus on clean code patterns, defensive security settings, and structured database operations. Read the technical breakdowns of our key architectures below.
           </p>
         </div>
@@ -58,28 +58,28 @@ export default function CaseStudiesPage() {
           {caseStudies.map((study, idx) => (
             <div 
               key={idx} 
-              className="bg-[#0a0a0a]/20 border border-slate-800/80 rounded-2xl p-8 flex flex-col justify-between hover:border-brand-blue/30 transition-all duration-300 group"
+              className="bg-white border border-slate-200 shadow-sm rounded-2xl p-8 flex flex-col justify-between hover:border-brand-cyan/50 hover:shadow-lg transition-all duration-300 group"
             >
               <div className="space-y-6">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold uppercase tracking-widest text-slate-500">{study.sector}</span>
-                  <div className="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-brand-cyan">
+                  <div className="w-8 h-8 rounded-lg bg-slate-100 border border-slate-200 flex items-center justify-center text-brand-cyan">
                     {study.sector === "Fintech" ? <Database className="w-4 h-4" /> : <Activity className="w-4 h-4" />}
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  <h2 className="text-xl font-bold text-white group-hover:text-brand-cyan transition-colors font-jakarta">
+                  <h2 className="text-xl font-bold text-slate-900 group-hover:text-brand-cyan transition-colors font-jakarta">
                     {study.title}
                   </h2>
-                  <p className="text-sm text-slate-400 leading-relaxed">
+                  <p className="text-sm text-slate-600 leading-relaxed">
                     {study.summary}
                   </p>
                 </div>
 
-                <div className="border-t border-slate-800/80 pt-4 space-y-2">
+                <div className="border-t border-slate-200 pt-4 space-y-2">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">Technical Focus</span>
-                  <p className="text-xs text-slate-400">{study.focus}</p>
+                  <p className="text-xs text-slate-600">{study.focus}</p>
                 </div>
               </div>
 
@@ -88,7 +88,7 @@ export default function CaseStudiesPage() {
                   {study.technologies.map((tech, techIdx) => (
                     <span 
                       key={techIdx} 
-                      className="bg-[#000000] border border-slate-800 px-2.5 py-1 rounded text-xs text-slate-350 font-mono"
+                      className="bg-slate-100 border border-slate-200 px-2.5 py-1 rounded text-xs text-slate-700 font-mono"
                     >
                       {tech}
                     </span>
@@ -111,7 +111,7 @@ export default function CaseStudiesPage() {
         </div>
 
         {/* Future Cases Notification */}
-        <div className="mt-16 p-8 border border-dashed border-slate-800 rounded-2xl text-center text-slate-500 text-xs sm:text-sm">
+        <div className="mt-16 p-8 border border-dashed border-slate-300 bg-slate-50 rounded-2xl text-center text-slate-600 text-xs sm:text-sm">
           <span>More case studies are currently undergoing security audits and will be published once cleared.</span>
         </div>
 

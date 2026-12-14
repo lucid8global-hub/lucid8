@@ -36,12 +36,12 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with a Lucid8 Expert on WhatsApp"
-      className="fixed bottom-6 right-6 z-40 flex items-center justify-center w-14 h-14 bg-brand-blue hover:bg-brand-blue/90 text-black rounded-full shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 group hover:shadow-brand-blue/20"
+      className="fixed bottom-6 right-6 z-40 flex items-center justify-center w-14 h-14 bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 text-white rounded-full shadow-lg shadow-amber-600/25 hover:scale-105 active:scale-95 transition-all duration-300 group"
     >
-      <MessageCircle className="w-6 h-6 fill-black text-black group-hover:rotate-12 transition-transform duration-300" />
+      <MessageCircle className="w-6 h-6 text-white group-hover:rotate-12 transition-transform duration-300" />
       
       {/* Tooltip */}
-      <span className="absolute right-16 bg-slate-900 border border-slate-800 text-white text-xs font-semibold px-3 py-1.5 rounded-lg opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-xl">
+      <span className="absolute right-16 bg-white border border-slate-200 text-slate-900 text-xs font-semibold px-3 py-1.5 rounded-lg opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap shadow-lg">
         Talk to an Expert
       </span>
     </a>

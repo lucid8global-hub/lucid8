@@ -35,18 +35,18 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-[#000000] border-t border-slate-800/80 pt-16 pb-8 text-slate-400">
+    <footer className="bg-slate-50 border-t border-slate-200 pt-16 pb-8 text-slate-600">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           
           {/* Brand Panel */}
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="inline-flex items-center space-x-2">
-              <span className="text-2xl font-bold tracking-tight text-white font-jakarta">
+              <span className="text-2xl font-bold tracking-tight text-slate-900 font-jakarta">
                 Lucid<span className="text-brand-cyan font-extrabold">8</span>
               </span>
             </Link>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-sm text-slate-600 leading-relaxed max-w-sm">
               Lucid8 Technologies is a software and AI development company in Kerala and Bangalore building custom software, web applications, mobile apps, AI solutions, e-commerce platforms, e-learning systems and digital products.
             </p>
             <div className="space-y-3">
@@ -56,7 +56,7 @@ export default function Footer() {
                   href="https://wa.me/918281184608"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm font-semibold text-slate-200 hover:text-brand-cyan transition-colors"
+                  className="text-sm font-semibold text-slate-800 hover:text-brand-cyan transition-colors"
                 >
                   +91 82811 84608
                 </a>
@@ -65,7 +65,7 @@ export default function Footer() {
                 <Mail className="w-4 h-4 text-brand-blue" />
                 <a
                   href="mailto:lucid8global@gmail.com"
-                  className="text-sm font-semibold text-slate-200 hover:text-brand-blue transition-colors"
+                  className="text-sm font-semibold text-slate-800 hover:text-brand-blue transition-colors"
                 >
                   lucid8global@gmail.com
                 </a>
@@ -75,7 +75,7 @@ export default function Footer() {
 
           {/* Column 1: Services */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-white font-jakarta mb-5">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-900 font-jakarta mb-5">
               Services
             </h3>
             <ul className="space-y-3">
@@ -94,7 +94,7 @@ export default function Footer() {
 
           {/* Column 2: Locations */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-white font-jakarta mb-5">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-900 font-jakarta mb-5">
               Locations
             </h3>
             <ul className="space-y-3">
@@ -113,7 +113,7 @@ export default function Footer() {
 
           {/* Column 3: Company */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-white font-jakarta mb-5">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-900 font-jakarta mb-5">
               Company
             </h3>
             <ul className="space-y-3">
@@ -133,18 +133,18 @@ export default function Footer() {
         </div>
 
         {/* Bottom Panel */}
-        <div className="mt-16 pt-8 border-t border-slate-800/60 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-xs text-slate-500">
             © 2026 Lucid8 Technologies. All rights reserved. Software &amp; AI Development in Kerala &amp; Bangalore.
           </div>
           <div className="flex space-x-6 text-xs text-slate-500">
-            <Link href="/privacy-policy" className="hover:text-slate-350 transition-colors">
+            <Link href="/privacy-policy" className="hover:text-slate-900 transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms-of-service" className="hover:text-slate-350 transition-colors">
+            <Link href="/terms-of-service" className="hover:text-slate-900 transition-colors">
               Terms of Service
             </Link>
-            <Link href="/sitemap.xml" className="hover:text-slate-350 transition-colors">
+            <Link href="/sitemap.xml" className="hover:text-slate-900 transition-colors">
               Sitemap
             </Link>
           </div>

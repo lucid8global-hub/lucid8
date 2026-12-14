@@ -96,17 +96,17 @@ export default async function ProjectDetailPage({
       case "Fintech":
         return <Database className="w-4 h-4 text-brand-cyan" />;
       case "Healthcare":
-        return <Activity className="w-4 h-4 text-emerald-400" />;
+        return <Activity className="w-4 h-4 text-emerald-600" />;
       case "AI & ML":
-        return <Sparkles className="w-4 h-4 text-amber-400" />;
+        return <Sparkles className="w-4 h-4 text-amber-600" />;
       case "Web Apps":
         return <Cpu className="w-4 h-4 text-brand-blue" />;
       case "Cybersecurity":
-        return <Shield className="w-4 h-4 text-red-400" />;
+        return <Shield className="w-4 h-4 text-red-600" />;
       case "Cloud & DevOps":
-        return <Cloud className="w-4 h-4 text-cyan-400" />;
+        return <Cloud className="w-4 h-4 text-cyan-600" />;
       default:
-        return <Layers className="w-4 h-4 text-slate-400" />;
+        return <Layers className="w-4 h-4 text-slate-500" />;
     }
   };
 
@@ -137,20 +137,20 @@ export default async function ProjectDetailPage({
         {/* Hero / Header */}
         <div className="py-12 md:py-16 space-y-6 max-w-4xl">
           <div className="flex flex-wrap items-center gap-3">
-            <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold text-slate-300">
+            <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700">
               {getCategoryIcon(project.category)}
               <span>{project.category}</span>
             </div>
-            <span className="text-slate-600">•</span>
+            <span className="text-slate-300">•</span>
             <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">{project.sector}</span>
-            <span className="text-slate-600">•</span>
-            <div className="flex items-center space-x-1 text-xs text-slate-400">
+            <span className="text-slate-300">•</span>
+            <div className="flex items-center space-x-1 text-xs text-slate-500">
               <Calendar className="w-3.5 h-3.5 mr-1" />
               <span>{project.year}</span>
             </div>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             {project.title}
           </h1>
 
@@ -158,7 +158,7 @@ export default async function ProjectDetailPage({
             {project.tagline}
           </p>
 
-          <p className="text-base text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base text-slate-600 leading-relaxed max-w-3xl">
             {project.fullDescription}
           </p>
 
@@ -169,7 +169,7 @@ export default async function ProjectDetailPage({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-white bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 transition-all shadow-lg shadow-brand-blue/20"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-white bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 transition-all shadow-lg shadow-amber-600/20"
               >
                 <ExternalLink className="w-4 h-4 mr-2" />
                 Launch Live Demo
@@ -181,7 +181,7 @@ export default async function ProjectDetailPage({
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-sm font-semibold text-slate-300 hover:text-white bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors"
+                className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-sm font-semibold text-slate-700 hover:text-slate-900 bg-white border border-slate-300 hover:border-slate-400 transition-colors"
               >
                 <GithubIcon className="w-4 h-4 mr-2" />
                 View Code Repository
@@ -191,7 +191,7 @@ export default async function ProjectDetailPage({
             {project.caseStudySlug && (
               <Link
                 href={`/case-studies/${project.caseStudySlug}`}
-                className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-sm font-semibold text-brand-cyan hover:text-white bg-[#0a0a0a] border border-brand-cyan/30 hover:border-brand-cyan transition-colors"
+                className="inline-flex items-center justify-center px-5 py-3 rounded-lg text-sm font-semibold text-brand-cyan hover:text-brand-blue bg-amber-50 border border-amber-200 hover:border-brand-cyan transition-colors"
               >
                 <FileText className="w-4 h-4 mr-2" />
                 Read Architecture Case Study
@@ -202,17 +202,17 @@ export default async function ProjectDetailPage({
 
         {/* Performance & Impact Metrics */}
         {project.metrics && project.metrics.length > 0 && (
-          <div className="py-8 border-y border-slate-800/80 my-8">
+          <div className="py-8 border-y border-slate-200 my-8">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {project.metrics.map((metric, idx) => (
                 <div 
                   key={idx} 
-                  className="bg-[#0a0a0a]/50 border border-slate-800/80 rounded-2xl p-6 text-center space-y-1 hover:border-brand-blue/30 transition-colors"
+                  className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center space-y-1 hover:border-brand-cyan/50 transition-colors"
                 >
-                  <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block">
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">
                     {metric.label}
                   </span>
-                  <div className="text-3xl font-extrabold text-white font-jakarta">
+                  <div className="text-3xl font-extrabold text-slate-900 font-jakarta">
                     {metric.value}
                   </div>
                 </div>
@@ -230,7 +230,7 @@ export default async function ProjectDetailPage({
             {/* Key Architectural Highlights */}
             {project.highlights && project.highlights.length > 0 && (
               <div className="space-y-6">
-                <h2 className="text-2xl font-bold text-white font-jakarta flex items-center">
+                <h2 className="text-2xl font-bold text-slate-900 font-jakarta flex items-center">
                   <Sparkles className="w-5 h-5 text-brand-cyan mr-2" />
                   <span>Key Architectural Capabilities</span>
                 </h2>
@@ -238,10 +238,10 @@ export default async function ProjectDetailPage({
                   {project.highlights.map((highlight, idx) => (
                     <div 
                       key={idx}
-                      className="bg-[#0a0a0a]/30 border border-slate-800/80 rounded-xl p-4 flex items-start space-x-3"
+                      className="bg-white border border-slate-200 shadow-sm rounded-xl p-4 flex items-start space-x-3"
                     >
                       <CheckCircle2 className="w-4 h-4 text-brand-cyan flex-shrink-0 mt-1" />
-                      <p className="text-sm text-slate-350 leading-relaxed">
+                      <p className="text-sm text-slate-700 leading-relaxed">
                         {highlight}
                       </p>
                     </div>
@@ -252,8 +252,8 @@ export default async function ProjectDetailPage({
 
             {/* Challenges and Solutions */}
             {(project.challenges || project.solutions) && (
-              <div className="space-y-8 pt-8 border-t border-slate-800/80">
-                <h2 className="text-2xl font-bold text-white font-jakarta">
+              <div className="space-y-8 pt-8 border-t border-slate-200">
+                <h2 className="text-2xl font-bold text-slate-900 font-jakarta">
                   Engineering Challenges & Solutions
                 </h2>
 
@@ -261,14 +261,14 @@ export default async function ProjectDetailPage({
                   {/* Challenges */}
                   {project.challenges && (
                     <div className="space-y-4">
-                      <h3 className="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center">
+                      <h3 className="text-sm font-bold uppercase tracking-wider text-amber-700 flex items-center">
                         <AlertTriangle className="w-4 h-4 mr-1.5" />
                         Target Challenges
                       </h3>
                       <ul className="space-y-3">
                         {project.challenges.map((chal, idx) => (
-                          <li key={idx} className="bg-amber-950/10 border border-amber-900/30 rounded-xl p-4 text-xs text-slate-350 leading-relaxed">
-                            <span className="font-bold text-amber-400 block mb-1">Challenge 0{idx + 1}</span>
+                          <li key={idx} className="bg-amber-50/70 border border-amber-200 rounded-xl p-4 text-xs text-slate-700 leading-relaxed">
+                            <span className="font-bold text-amber-700 block mb-1">Challenge 0{idx + 1}</span>
                             {chal}
                           </li>
                         ))}
@@ -285,7 +285,7 @@ export default async function ProjectDetailPage({
                       </h3>
                       <ul className="space-y-3">
                         {project.solutions.map((sol, idx) => (
-                          <li key={idx} className="bg-brand-blue/5 border border-brand-blue/20 rounded-xl p-4 text-xs text-slate-350 leading-relaxed">
+                          <li key={idx} className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-700 leading-relaxed">
                             <span className="font-bold text-brand-cyan block mb-1">Solution 0{idx + 1}</span>
                             {sol}
                           </li>
@@ -303,8 +303,8 @@ export default async function ProjectDetailPage({
           <div className="lg:col-span-4 space-y-8">
             
             {/* Metadata Card */}
-            <div className="bg-[#0a0a0a]/50 border border-slate-800/90 rounded-2xl p-6 space-y-6">
-              <h3 className="text-base font-bold text-white font-jakarta border-b border-slate-800 pb-3">
+            <div className="bg-white border border-slate-200 shadow-sm rounded-2xl p-6 space-y-6">
+              <h3 className="text-base font-bold text-slate-900 font-jakarta border-b border-slate-200 pb-3">
                 Project Overview
               </h3>
 
@@ -312,37 +312,37 @@ export default async function ProjectDetailPage({
                 {project.client && (
                   <div className="flex items-center justify-between">
                     <span className="text-slate-500 font-medium">Client / Domain:</span>
-                    <span className="text-slate-300 font-semibold">{project.client}</span>
+                    <span className="text-slate-800 font-semibold">{project.client}</span>
                   </div>
                 )}
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 font-medium">Category:</span>
-                  <span className="text-slate-300 font-semibold">{project.category}</span>
+                  <span className="text-slate-800 font-semibold">{project.category}</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 font-medium">Sector:</span>
-                  <span className="text-slate-300 font-semibold">{project.sector}</span>
+                  <span className="text-slate-800 font-semibold">{project.sector}</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 font-medium">Status:</span>
-                  <span className="text-emerald-400 font-semibold">{project.status}</span>
+                  <span className="text-emerald-700 font-semibold">{project.status}</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-slate-500 font-medium">Release Year:</span>
-                  <span className="text-slate-300 font-semibold">{project.year}</span>
+                  <span className="text-slate-800 font-semibold">{project.year}</span>
                 </div>
               </div>
 
               {/* Technologies */}
-              <div className="pt-4 border-t border-slate-800 space-y-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block">
+              <div className="pt-4 border-t border-slate-200 space-y-3">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">
                   Technologies Integrated
                 </span>
                 <div className="flex flex-wrap gap-1.5">
                   {project.technologies.map((tech, idx) => (
                     <span
                       key={idx}
-                      className="bg-black border border-slate-800 px-2.5 py-1 rounded text-xs text-slate-300 font-mono"
+                      className="bg-slate-100 border border-slate-200 px-2.5 py-1 rounded text-xs text-slate-700 font-mono"
                     >
                       {tech}
                     </span>
@@ -351,7 +351,7 @@ export default async function ProjectDetailPage({
               </div>
 
               {/* Action Buttons */}
-              <div className="pt-4 border-t border-slate-800 space-y-2">
+              <div className="pt-4 border-t border-slate-200 space-y-2">
                 <Link
                   href="/contact"
                   className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-xs font-bold text-white bg-brand-blue hover:opacity-90 transition-opacity"
@@ -360,7 +360,7 @@ export default async function ProjectDetailPage({
                 </Link>
                 <Link
                   href="/projects"
-                  className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white bg-slate-900 border border-slate-800 transition-colors"
+                  className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-xs font-semibold text-slate-700 hover:text-slate-900 bg-slate-100 border border-slate-200 transition-colors"
                 >
                   ← Back to All Projects
                 </Link>
@@ -373,9 +373,9 @@ export default async function ProjectDetailPage({
 
         {/* Other Projects / Navigation */}
         {otherProjects.length > 0 && (
-          <div className="mt-16 pt-12 border-t border-slate-800 space-y-8">
+          <div className="mt-16 pt-12 border-t border-slate-200 space-y-8">
             <div className="flex items-center justify-between">
-              <h3 className="text-xl font-bold text-white font-jakarta">
+              <h3 className="text-xl font-bold text-slate-900 font-jakarta">
                 Explore Other Projects
               </h3>
               <Link
@@ -392,16 +392,16 @@ export default async function ProjectDetailPage({
                 <Link
                   key={p.id}
                   href={`/projects/${p.slug}`}
-                  className="bg-[#0a0a0a]/30 border border-slate-800/80 hover:border-brand-blue/40 rounded-xl p-6 space-y-3 group transition-all"
+                  className="bg-white border border-slate-200 shadow-sm hover:border-brand-cyan/50 rounded-xl p-6 space-y-3 group transition-all"
                 >
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-500">{p.sector}</span>
                     <span className="text-xs text-brand-cyan font-semibold">{p.category}</span>
                   </div>
-                  <h4 className="text-lg font-bold text-white group-hover:text-brand-cyan transition-colors font-jakarta">
+                  <h4 className="text-lg font-bold text-slate-900 group-hover:text-brand-cyan transition-colors font-jakarta">
                     {p.title}
                   </h4>
-                  <p className="text-xs text-slate-400 leading-relaxed line-clamp-2">
+                  <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
                     {p.description}
                   </p>
                 </Link>

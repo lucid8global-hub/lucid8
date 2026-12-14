@@ -46,16 +46,16 @@ export default function CareersPage() {
         {/* Hero Section */}
         <div className="py-12 md:py-20 space-y-6 max-w-4xl">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">Join the Team</span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             Engineering-First Careers
           </h1>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
             We value technical discipline, code clarity, and security. We avoid quick templates, focusing on robust solutions that solve actual business challenges.
           </p>
         </div>
 
         {/* Culture & Values */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 py-16 border-t border-slate-800/60">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 py-16 border-t border-slate-200">
           {[
             {
               title: "Security by Design",
@@ -65,7 +65,7 @@ export default function CareersPage() {
             {
               title: "Quality Engineering Focus",
               desc: "We write automated test suites and run performance stress checks to guarantee application reliability.",
-              icon: <Zap className="w-5 h-5 text-amber-400" />
+              icon: <Zap className="w-5 h-5 text-amber-600" />
             },
             {
               title: "Modular Abstractions",
@@ -73,43 +73,43 @@ export default function CareersPage() {
               icon: <Cpu className="w-5 h-5 text-brand-purple" />
             }
           ].map((val, idx) => (
-            <div key={idx} className="bg-[#0a0a0a]/20 border border-slate-800/80 p-6 rounded-xl space-y-3">
-              <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-900 border border-slate-800 text-slate-200">
+            <div key={idx} className="bg-white border border-slate-200 shadow-sm p-6 rounded-xl space-y-3">
+              <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-slate-100 border border-slate-200 text-slate-800">
                 {val.icon}
               </div>
-              <h3 className="text-base font-bold text-white font-jakarta">{val.title}</h3>
-              <p className="text-xs sm:text-sm text-slate-405 leading-relaxed">{val.desc}</p>
+              <h3 className="text-base font-bold text-slate-900 font-jakarta">{val.title}</h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{val.desc}</p>
             </div>
           ))}
         </div>
 
         {/* Open Job list */}
-        <div className="py-16 border-t border-slate-800/60 space-y-12">
+        <div className="py-16 border-t border-slate-200 space-y-12">
           <div className="space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-purple">Active Openings</span>
-            <h2 className="text-3xl font-bold text-white font-jakarta">Open Engineering Positions</h2>
+            <h2 className="text-3xl font-bold text-slate-900 font-jakarta">Open Engineering Positions</h2>
           </div>
 
           <div className="space-y-6">
             {openRoles.map((role, idx) => (
               <div 
                 key={idx} 
-                className="bg-[#0a0a0a]/10 border border-slate-800/60 p-8 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-6 hover:border-brand-blue/30 transition-colors duration-300"
+                className="bg-white border border-slate-200 shadow-sm p-8 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-6 hover:border-brand-cyan/50 transition-colors duration-300"
               >
                 <div className="space-y-3 max-w-2xl">
                   <div className="flex flex-wrap items-center gap-3">
                     <span className="text-xs font-bold uppercase tracking-widest text-slate-500">{role.division}</span>
-                    <span className="text-slate-700 hidden sm:inline">•</span>
+                    <span className="text-slate-300 hidden sm:inline">•</span>
                     <span className="text-xs text-brand-cyan font-semibold">{role.location}</span>
                   </div>
-                  <h3 className="text-lg font-bold text-white font-jakarta">{role.title}</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed">{role.requirements}</p>
+                  <h3 className="text-lg font-bold text-slate-900 font-jakarta">{role.title}</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">{role.requirements}</p>
                 </div>
 
                 <div className="flex-shrink-0">
                   <a
                     href="mailto:lucid8global@gmail.com?subject=Application%20for%20Position%3A%20Senior%20Full-Stack%2520Developer"
-                    className="inline-flex items-center justify-center px-5 py-2.5 bg-slate-900 border border-slate-800 text-xs font-bold text-slate-200 hover:text-white rounded-lg transition-colors group"
+                    className="inline-flex items-center justify-center px-5 py-2.5 bg-slate-100 border border-slate-200 text-xs font-bold text-slate-800 hover:bg-slate-200 hover:text-slate-900 rounded-lg transition-colors group"
                   >
                     <span>Apply via Email</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform" />
@@ -121,9 +121,9 @@ export default function CareersPage() {
         </div>
 
         {/* Speculative Application Block */}
-        <div className="mt-12 p-8 bg-[#0a0a0a]/20 border border-slate-850 rounded-2xl text-center space-y-4 max-w-3xl mx-auto">
-          <h3 className="text-lg font-bold text-white font-jakarta">Don&apos;t see a matching position?</h3>
-          <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+        <div className="mt-12 p-8 bg-slate-50 border border-slate-200 rounded-2xl text-center space-y-4 max-w-3xl mx-auto">
+          <h3 className="text-lg font-bold text-slate-900 font-jakarta">Don&apos;t see a matching position?</h3>
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
             We are always looking for skilled developers, cybersecurity analysts, and quality engineers. Send your resume and technical profile to <a href="mailto:lucid8global@gmail.com" className="text-brand-cyan hover:underline">lucid8global@gmail.com</a>.
           </p>
         </div>

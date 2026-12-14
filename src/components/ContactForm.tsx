@@ -78,13 +78,13 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="bg-[#0a0a0a]/40 border border-brand-cyan/30 p-8 rounded-2xl text-center space-y-6 animate-fade-in-up">
-        <div className="inline-flex items-center justify-center w-16 h-16 bg-brand-cyan/10 text-brand-cyan rounded-full">
+      <div className="bg-white border border-brand-cyan/30 shadow-sm p-8 rounded-2xl text-center space-y-6 animate-fade-in-up">
+        <div className="inline-flex items-center justify-center w-16 h-16 bg-amber-50 text-brand-cyan rounded-full">
           <CheckCircle2 className="w-8 h-8" />
         </div>
         <div className="space-y-2">
-          <h3 className="text-xl font-bold text-white font-jakarta">Inquiry Received Successfully</h3>
-          <p className="text-sm text-slate-400 max-w-md mx-auto leading-relaxed">
+          <h3 className="text-xl font-bold text-slate-900 font-jakarta">Inquiry Received Successfully</h3>
+          <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
             Thank you for reaching out to Lucid8 Technologies. Our consulting engineering team will review your project details and get back to you within 24 business hours.
           </p>
         </div>
@@ -101,9 +101,9 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6 bg-[#0a0a0a]/20 border border-slate-800/80 p-8 rounded-2xl">
+    <form onSubmit={handleSubmit} className="space-y-6 bg-white border border-slate-200 shadow-sm p-8 rounded-2xl">
       {status === "error" && (
-        <div className="p-4 bg-red-500/10 border border-red-500/20 rounded-lg flex items-start space-x-3 text-red-400 text-sm">
+        <div className="p-4 bg-red-50 border border-red-200 rounded-lg flex items-start space-x-3 text-red-700 text-sm">
           <AlertCircle className="w-5 h-5 flex-shrink-0 mt-0.5" />
           <span>An error occurred while submitting your message. Please try again or chat directly on WhatsApp.</span>
         </div>
@@ -112,7 +112,7 @@ export default function ContactForm() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {/* Name */}
         <div>
-          <label htmlFor="name" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+          <label htmlFor="name" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
             Your Name *
           </label>
           <input
@@ -122,16 +122,16 @@ export default function ContactForm() {
             value={formData.name}
             onChange={handleChange}
             placeholder="John Doe"
-            className={`w-full bg-[#000000] border ${
-              errors.name ? "border-red-500" : "border-slate-800 focus:border-brand-blue"
-            } rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors`}
+            className={`w-full bg-white border ${
+              errors.name ? "border-red-500" : "border-slate-300 focus:border-brand-blue"
+            } rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors`}
           />
-          {errors.name && <p className="text-xs text-red-500 mt-1">{errors.name}</p>}
+          {errors.name && <p className="text-xs text-red-600 mt-1">{errors.name}</p>}
         </div>
 
         {/* Email */}
         <div>
-          <label htmlFor="email" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+          <label htmlFor="email" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
             Business Email *
           </label>
           <input
@@ -141,18 +141,18 @@ export default function ContactForm() {
             value={formData.email}
             onChange={handleChange}
             placeholder="john@company.com"
-            className={`w-full bg-[#000000] border ${
-              errors.email ? "border-red-500" : "border-slate-800 focus:border-brand-blue"
-            } rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors`}
+            className={`w-full bg-white border ${
+              errors.email ? "border-red-500" : "border-slate-300 focus:border-brand-blue"
+            } rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors`}
           />
-          {errors.email && <p className="text-xs text-red-500 mt-1">{errors.email}</p>}
+          {errors.email && <p className="text-xs text-red-600 mt-1">{errors.email}</p>}
         </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {/* Company Name */}
         <div>
-          <label htmlFor="company" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+          <label htmlFor="company" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
             Company Name
           </label>
           <input
@@ -162,13 +162,13 @@ export default function ContactForm() {
             value={formData.company}
             onChange={handleChange}
             placeholder="Enterprise Inc."
-            className="w-full bg-[#000000] border border-slate-800 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors"
+            className="w-full bg-white border border-slate-300 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
           />
         </div>
 
         {/* Phone */}
         <div>
-          <label htmlFor="phone" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+          <label htmlFor="phone" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
             Phone / Mobile *
           </label>
           <input
@@ -178,7 +178,7 @@ export default function ContactForm() {
             value={formData.phone}
             onChange={handleChange}
             placeholder="+91 99999 99999"
-            className="w-full bg-[#000000] border border-slate-800 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors"
+            className="w-full bg-white border border-slate-300 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
           />
         </div>
       </div>
@@ -186,7 +186,7 @@ export default function ContactForm() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {/* Service Dropdown */}
         <div>
-          <label htmlFor="service" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+          <label htmlFor="service" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
             Required Service
           </label>
           <select
@@ -194,7 +194,7 @@ export default function ContactForm() {
             name="service"
             value={formData.service}
             onChange={handleChange}
-            className="w-full bg-[#000000] border border-slate-800 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors"
+            className="w-full bg-white border border-slate-300 focus:border-brand-blue rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-colors"
           >
             <option value="software-development">Custom Software Development</option>
             <option value="web-development">Web Application Development</option>
@@ -215,7 +215,7 @@ export default function ContactForm() {
 
       {/* Description */}
       <div>
-        <label htmlFor="description" className="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+        <label htmlFor="description" className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
           Project Description *
         </label>
         <textarea
@@ -225,11 +225,11 @@ export default function ContactForm() {
           value={formData.description}
           onChange={handleChange}
           placeholder="Briefly describe your objectives, timelines, and technical requirements..."
-          className={`w-full bg-[#000000] border ${
-            errors.description ? "border-red-500" : "border-slate-800 focus:border-brand-blue"
-          } rounded-lg px-4 py-3 text-sm text-white focus:outline-none transition-colors resize-none`}
+          className={`w-full bg-white border ${
+            errors.description ? "border-red-500" : "border-slate-300 focus:border-brand-blue"
+          } rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors resize-none`}
         />
-        {errors.description && <p className="text-xs text-red-500 mt-1">{errors.description}</p>}
+        {errors.description && <p className="text-xs text-red-600 mt-1">{errors.description}</p>}
       </div>
 
       <div>

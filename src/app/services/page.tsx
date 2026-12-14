@@ -59,7 +59,7 @@ const serviceGroups = [
   {
     title: "Cybersecurity, QA & Cloud Infrastructure",
     desc: "Defending digital assets, ensuring zero-bug releases, and automating reliable cloud deployment pipelines.",
-    icon: <Shield className="w-6 h-6 text-amber-400" />,
+    icon: <Shield className="w-6 h-6 text-amber-600" />,
     items: [
       { name: "Cybersecurity Consulting", href: "/services/cybersecurity", desc: "Defensive planning, risk assessments, secure SDLC setups, and compliance consulting." },
       { name: "Security & Penetration Testing", href: "/services/security-testing", desc: "Web app audits, API threat reviews, credential tests, and vulnerability reporting." },
@@ -83,10 +83,10 @@ export default function ServicesPage() {
         {/* Hero Area */}
         <div className="py-12 md:py-20 space-y-6 max-w-4xl">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">Engineering Divisions</span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             Software &amp; AI Service Architecture
           </h1>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
             Lucid8 Technologies provides structured software development, AI solutions, web applications, mobile apps, SaaS, and cybersecurity engineering for businesses across Kerala, Bangalore, and global markets.
           </p>
         </div>
@@ -94,16 +94,16 @@ export default function ServicesPage() {
         {/* Group lists */}
         <div className="space-y-16 mt-8">
           {serviceGroups.map((group, idx) => (
-            <div key={idx} className="border-t border-slate-800/80 pt-12 first:border-t-0 first:pt-0">
+            <div key={idx} className="border-t border-slate-200 pt-12 first:border-t-0 first:pt-0">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
                 
                 {/* Column left - Group Header */}
                 <div className="lg:col-span-4 space-y-4">
-                  <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-slate-100 border border-slate-200">
                     {group.icon}
                   </div>
-                  <h2 className="text-2xl font-bold text-white font-jakarta">{group.title}</h2>
-                  <p className="text-sm text-slate-400 leading-relaxed max-w-sm">{group.desc}</p>
+                  <h2 className="text-2xl font-bold text-slate-900 font-jakarta">{group.title}</h2>
+                  <p className="text-sm text-slate-600 leading-relaxed max-w-sm">{group.desc}</p>
                 </div>
 
                 {/* Column right - Sub items Grid */}
@@ -112,12 +112,12 @@ export default function ServicesPage() {
                     <Link
                       key={itemIdx}
                       href={item.href}
-                      className="group block p-6 bg-[#0a0a0a]/20 border border-slate-800/80 rounded-xl hover:border-brand-blue/30 hover:bg-[#0a0a0a]/40 hover:shadow-lg hover:shadow-brand-blue/5 transition-all duration-300"
+                      className="group block p-6 bg-white border border-slate-200 shadow-sm rounded-xl hover:border-brand-cyan/50 hover:shadow-lg hover:shadow-amber-500/5 transition-all duration-300"
                     >
-                      <h3 className="text-base font-bold text-white group-hover:text-brand-cyan transition-colors font-jakarta">
+                      <h3 className="text-base font-bold text-slate-900 group-hover:text-brand-cyan transition-colors font-jakarta">
                         {item.name}
                       </h3>
-                      <p className="text-xs text-slate-400 mt-2 leading-relaxed">
+                      <p className="text-xs text-slate-600 mt-2 leading-relaxed">
                         {item.desc}
                       </p>
                       <div className="text-xs font-semibold text-brand-blue group-hover:text-brand-cyan flex items-center mt-4">
@@ -134,15 +134,15 @@ export default function ServicesPage() {
         </div>
 
         {/* Bottom Panel */}
-        <div className="mt-20 p-8 bg-[#0a0a0a]/10 border border-slate-800 rounded-2xl text-center space-y-6 max-w-4xl mx-auto">
-          <h3 className="text-xl font-bold text-white font-jakarta">Require a custom or cross-functional stack?</h3>
-          <p className="text-sm text-slate-400 max-w-xl mx-auto leading-relaxed">
+        <div className="mt-20 p-8 bg-slate-50 border border-slate-200 rounded-2xl text-center space-y-6 max-w-4xl mx-auto">
+          <h3 className="text-xl font-bold text-slate-900 font-jakarta">Require a custom or cross-functional stack?</h3>
+          <p className="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed">
             Our consulting engineers assemble dedicated project teams containing software architects, AI engineers, and cloud specialists to address complex technical goals.
           </p>
           <div>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-white bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 transition-all duration-300 shadow-lg shadow-brand-blue/20"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-lg text-sm font-bold text-white bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 transition-all duration-300 shadow-lg shadow-amber-600/20"
             >
               Consult with an Architect
               <ArrowRight className="w-4 h-4 ml-2" />

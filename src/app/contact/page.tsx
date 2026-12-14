@@ -26,10 +26,10 @@ export default function ContactPage() {
         {/* Hero Section */}
         <div className="py-12 md:py-16 space-y-6 max-w-4xl">
           <span className="text-xs font-bold uppercase tracking-wider text-brand-cyan">Get In Touch</span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight font-jakarta">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight font-jakarta">
             Start a Conversation
           </h1>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
             Partner with Lucid8&apos;s consulting engineers to audit systems, design artificial intelligence frameworks, optimize cloud architecture, and build custom web/mobile platforms.
           </p>
         </div>
@@ -39,20 +39,20 @@ export default function ContactPage() {
           
           {/* Left panel: Info & CTAs */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="space-y-6 bg-[#0a0a0a]/25 border border-slate-805/80 p-8 rounded-2xl">
-              <h2 className="text-xl font-bold text-white font-jakarta">Contact Details</h2>
-              <p className="text-sm text-slate-400 leading-relaxed">
+            <div className="space-y-6 bg-white border border-slate-200 shadow-sm p-8 rounded-2xl">
+              <h2 className="text-xl font-bold text-slate-900 font-jakarta">Contact Details</h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
                 Choose the channel that fits your timeline. We respond to emails and WhatsApp messages within 24 business hours.
               </p>
 
               <div className="space-y-4 pt-2">
                 {/* WhatsApp Card */}
-                <div className="bg-[#000000] border border-slate-850 p-5 rounded-xl space-y-3 group hover:border-emerald-500/30 transition-colors">
-                  <div className="flex items-center space-x-3 text-emerald-400">
-                    <MessageSquare className="w-5 h-5 fill-emerald-400/10" />
+                <div className="bg-slate-50 border border-slate-200 p-5 rounded-xl space-y-3 group hover:border-emerald-500/40 transition-colors">
+                  <div className="flex items-center space-x-3 text-emerald-700">
+                    <MessageSquare className="w-5 h-5 fill-emerald-500/10" />
                     <span className="text-sm font-bold font-jakarta">WhatsApp Lead Direct</span>
                   </div>
-                  <p className="text-xs text-slate-450">
+                  <p className="text-xs text-slate-600">
                     Ideal for rapid consultations, pricing checks, and initial scheduling discussions.
                   </p>
                   <div>
@@ -60,7 +60,7 @@ export default function ContactPage() {
                       href="https://wa.me/918281184608?text=Hello%20Lucid8%2C%20I%20would%2520like%2520to%2520discuss%2520a%2520project."
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-bold text-emerald-400 hover:text-emerald-300 transition-colors flex items-center"
+                      className="text-xs font-bold text-emerald-700 hover:text-emerald-600 transition-colors flex items-center"
                     >
                       <span>Start a Conversation on WhatsApp</span>
                       <ArrowRightIcon className="w-3 h-3 ml-1" />
@@ -69,12 +69,12 @@ export default function ContactPage() {
                 </div>
 
                 {/* Email Card */}
-                <div className="bg-[#000000] border border-slate-850 p-5 rounded-xl space-y-3 group hover:border-brand-blue/30 transition-colors">
+                <div className="bg-slate-50 border border-slate-200 p-5 rounded-xl space-y-3 group hover:border-brand-blue/40 transition-colors">
                   <div className="flex items-center space-x-3 text-brand-blue">
                     <Mail className="w-5 h-5" />
                     <span className="text-sm font-bold font-jakarta">Corporate Inbox</span>
                   </div>
-                  <p className="text-xs text-slate-455">
+                  <p className="text-xs text-slate-600">
                     Submit RFPs, engineering checklists, job requests, or general partnership outlines.
                   </p>
                   <div>
@@ -91,11 +91,11 @@ export default function ContactPage() {
             </div>
 
             {/* Trust Badges */}
-            <div className="bg-[#0a0a0a]/15 border border-slate-850 p-6 rounded-2xl flex items-start space-x-3 text-slate-400">
+            <div className="bg-slate-50 border border-slate-200 p-6 rounded-2xl flex items-start space-x-3 text-slate-600">
               <ShieldCheck className="w-6 h-6 text-brand-cyan flex-shrink-0 mt-0.5" />
               <div className="space-y-1">
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-300 font-jakarta block">Privacy Assured</span>
-                <p className="text-xs text-slate-450 leading-relaxed">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-800 font-jakarta block">Privacy Assured</span>
+                <p className="text-xs text-slate-600 leading-relaxed">
                   We process inquiries securely. Your email, documents, and database plans are protected under privacy guidelines.
                 </p>
               </div>

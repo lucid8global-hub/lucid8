@@ -47,7 +47,7 @@ export default function RootLayout({
       <head>
         <JsonLd schema={[getOrganizationSchema(), getWebSiteSchema()]} />
       </head>
-      <body className="min-h-full flex flex-col bg-[#000000] text-slate-200 selection:bg-brand-cyan/30 selection:text-white">
+      <body className="min-h-full flex flex-col bg-white text-slate-900 selection:bg-amber-200 selection:text-slate-900">
         <Navbar />
         <main className="flex-grow">
           {children}
